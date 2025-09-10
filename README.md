@@ -1,0 +1,1 @@
+This project analyzes the likelihood of houses being destroyed in the 2025 Palisades Fire. Please check the report at https://arcg.is/1emvOf.
